@@ -1,4 +1,4 @@
-# Songtracker Pro Wiki
+Software technical specifications:
 
 ## Database
 * [SQL Server Express](https://docs.microsoft.com/en-us/sql/sql-server/?view=sql-server-ver15)
