@@ -40,11 +40,11 @@ The API provides the following operations. All operations except the root path r
 | PUT | /users/{id}/accounts/{id} | Update user account | SysAdmin, PubAdmin, LabelAdmin, _Self_ | [UserAccount](#useraccount) |
 | DELETE | /users/{id}/accounts/{id} | Delete user account | SysAdmin, PubAdmin, LabelAdmin, _Self_ | |
 ### Publisher
-| Verb | Path | Operation | Allowed |
-| :---- | :---- | :--------- | :------- |
-| GET | /publishers | List publishers | SysAdmin |
-| POST | /publishers | Add publishers | SysAdmin |
-| GET | /publishers/{id} | Get publisher | _Anybody_ |
+| Verb | Path | Operation | Allowed | Body |
+| :---- | :---- | :--------- | :------- | :------- |
+| GET | /publishers | List publishers | SysAdmin | [Publisher](#publisher-1) |
+| POST | /publishers | Add publishers | SysAdmin | [Publisher](#publisher-1) |
+| GET | /publishers/{id} | Get publisher | _Anybody_ | |
 | PUT | /publishers/{id} | Update publisher | SysAdmin, PubAdmin |
 ### Record Label
 | Verb | Path | Operation | Allowed |
@@ -154,6 +154,31 @@ The API provides the following operations. All operations except the root path r
     "id": 3,
     "name": "Live Streaming"
   }]
+}
+```
+### Publisher
+```json
+{
+  "name": "Music Publisher",
+  "taxId": "12-345678",
+  "email": "test@publisher.com",
+  "phone": "(123) 123-1234",
+  "address": {
+    "street": "555 Six St.",
+     "city": "Brooklyn",
+     "region": "NY",
+     "postalCode": "88888",
+     "country": {
+       "id": 1,
+       "name": "United States",
+       "isoCode": "USA"
+     }
+   },
+   "performingRightsOrganization": {
+     "id": 2,
+     "name": "ASCAP"
+   },
+   "performingRightsOrganizationPublisherNumber": "9999999"
 }
 ```
 ### User
