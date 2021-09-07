@@ -189,7 +189,7 @@ The API provides the following operations. All operations except the root path r
   "email": "test@recordlabel.com",
   "phone": "(333) 333-3333",
   "address": {
-    "street": "999 Tahoma 
+    "street": "999 Tahoma St."
     "city": "Sacramento",
     "region": "CA",
     "postalCode": "90243",
