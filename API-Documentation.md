@@ -74,3 +74,13 @@ The API provides the following operations. All operations except the root path r
 | GET | /artists/{id}/members | List artist members | _Anybody_ |
 | POST | /artists/{id}/members | Add artist member | SysAdmin, LabelAdmin, _Roles(ArtistMember, ArtistManager)_ |
 | PUT | /artists/{id}/members/{id} | Update artist member |  SysAdmin, LabelAdmin, _Roles(ArtistMember, ArtistManager)_ |
+
+## JSON
+### Login
+```json
+{
+  "authenticationId": "email@mydomain.net",
+  "authenticationToken": "OAUTHTOKEN",
+  "tokenExpiration": "2021-09-06T00:01:00.000Z"
+}
+```
