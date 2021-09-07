@@ -1,67 +1,68 @@
 # API Documentation
 ## System Operations
-| Verb | Path | Operation |
-| ---- | ---- | --------- |
-| GET | / | Get API info |
-| POST | /login | Login user |
-| POST | /logout | Logout user |
-| GET | /system | Get system info |
-| POST | /system/seed | Seed system data |
-| GET | /countries | List countries |
-| GET | /performing-rights-organizations | List performing rights organizations |
-| GET | /services | List services |
-| GET | /platforms | List platforms |
-| POST | /platforms | Add platform |
-| GET | /platforms/{id} | Get platform |
-| PUT | /platforms/{id} | Update platform |
+| Verb | Path | Operation | Allowed |
+| ---- | ---- | --------- | ------- |
+| GET | / | Get API info | _Anybody_ |
+| POST | /login | Login user | _Anybody_ |
+| POST | /logout | Logout user | _Anybody_ |
+| GET | /system | Get system info | SysAdmin |
+| POST | /system/seed | Seed system data | SysAdmin |
+| GET | /countries | List countries | _Anybody_ |
+| GET | /performing-rights-organizations | List performing rights organizations | _Anybody_ |
+| GET | /services | List services | _Anybody_ |
+| GET | /platforms | List platforms | _Anybody_ |
+| POST | /platforms | Add platform | SysAdmin |
+| GET | /platforms/{id} | Get platform | _Anybody_ |
+| PUT | /platforms/{id} | Update platform | SysAdmin |
 ## User Operations
-| Verb | Path | Operation |
-| ---- | ---- | --------- |
-| GET | /invitations | List invitations |
-| POST | /invitations | Send invitation |
-| GET | /invitations/{uuid} | Get invitation |
-| POST | /invitations/{uuid} | Accept invitation |
-| PUT | /invitations/{uuid} | Resend invitation |
-| DELETE | /invitations/{uuid} | Delete invitation |
-| GET | /users | List users |
-| POST | /users | Add user |
-| GET | /users/{id} | Get user|
-| PUT | /users/{id} | Update user |
-| GET | /users/{id}/accounts | List user accounts |
-| POST | /users/{id}/accounts | Add user account |
-| PUT | /users/{id}/accounts/{id} | Update user account |
-| DELETE | /users/{id}/accounts/{id} | Delete user account |
+| Verb | Path | Operation | Allowed |
+| ---- | ---- | --------- | ------- |
+| GET | /invitations | List invitations | SysAdmin, PubAdmin, LabelAdmin |
+| POST | /invitations | Send invitation | SysAdmin, PubAdmin, LabelAdmin |
+| GET | /invitations/{uuid} | Get invitation | _Anybody_ |
+| POST | /invitations/{uuid} | Accept invitation | _Anybody_ |
+| PUT | /invitations/{uuid} | Resend invitation | SysAdmin, PubAdmin, LabelAdmin |
+| DELETE | /invitations/{uuid} | Delete invitation | SysAdmin, PubAdmin, LabelAdmin |
+| GET | /users | List users | SysAdmin, PubAdmin, LabelAdmin |
+| POST | /users | Add user | SysAdmin |
+| GET | /users/{id} | Get user | SysAdmin, PubAdmin, LabelAdmin, _Self_ |
+| PUT | /users/{id} | Update user | SysAdmin, PubAdmin, LabelAdmin, _Self_ |
+| GET | /users/{id}/accounts | List user accounts | SysAdmin, PubAdmin, LabelAdmin, _Self_ |
+| POST | /users/{id}/accounts | Add user account | SysAdmin, PubAdmin, LabelAdmin, _Self_ |
+| PUT | /users/{id}/accounts/{id} | Update user account | SysAdmin, PubAdmin, LabelAdmin, _Self_ |
+| DELETE | /users/{id}/accounts/{id} | Delete user account | SysAdmin, PubAdmin, LabelAdmin, _Self_ |
 ## Publisher Operations
-| Verb | Path | Operation |
-| ---- | ---- | --------- |
-| GET | /publishers | List publishers |
-| POST | /publishers | Add publishers |
-| GET | /publishers/{id} | Get publisher |
-| PUT | /publishers/{id} | Update publisher |
+| Verb | Path | Operation | Allowed |
+| ---- | ---- | --------- | ------- |
+| GET | /publishers | List publishers | SysAdmin |
+| POST | /publishers | Add publishers | SysAdmin |
+| GET | /publishers/{id} | Get publisher | _Anybody_ |
+| PUT | /publishers/{id} | Update publisher | SysAdmin, PubAdmin |
 ## Record Label Operations
-| Verb | Path | Operation |
-| ---- | ---- | --------- |
-| GET | /record-labels | List record labels |
-| POST | /record-labels | Add record label |
-| GET | /record-labels/{id} | Get record label |
-| PUT | /record-labels/{id} | Update record label |
+| Verb | Path | Operation | Allowed |
+| ---- | ---- | --------- | ------- |
+| GET | /record-labels | List record labels | SysAdmin |
+| POST | /record-labels | Add record label | SysAdmin |
+| GET | /record-labels/{id} | Get record label | _Anybody_ |
+| PUT | /record-labels/{id} | Update record label | SysAdmin, LabelAdmin |
 ## Artist Operations
-| Verb | Path | Operation |
-| ---- | ---- | --------- |
-| GET | /artists | List artists |
-| POST | /artists | Add artist |
-| GET | /artists/{id} | Get artist |
-| PUT | /artists/{id} | Update artist |
-| GET | /artists/{id}/accounts | List artist accounts |
-| POST | /artists/{id}/accounts | Add artist account |
-| PUT | /artists/{id}/accounts/{id} | Update artist account |
-| DELETE | /artists/{id}/accounts/{id} | Delete artist account |
-| GET | /artists/{id}/links | List artist links |
-| POST | /artists/{id}/links | Add artist link |
-| DELETE | /artists/{id}/links/{id} | Delete artist link |
-| GET | /artists/{id}/managers | List artist managers |
-| POST | /artists/{id}/managers | Add artist manager |
-| DELETE | /artists/{id}/managers/{id} | Delete artist manager |
-| GET | /artists/{id}/members | List artist members |
-| POST | /artists/{id}/members | Add artist member |
-| DELETE | /artists/{id}/members/{id} | Delete artist member |
+| Verb | Path | Operation | Allowed |
+| ---- | ---- | --------- | ------- |
+| GET | /artists | List artists | _Anybody_ |
+| POST | /artists | Add artist | SysAdmin, LabelAdmin |
+| GET | /artists/{id} | Get artist | _Anybody_ |
+| PUT | /artists/{id} | Update artist | SysAdmin, LabelAdmin, _Roles(ArtistMember, ArtistManager)_ |
+| GET | /artists/{id}/accounts | List artist accounts | SysAdmin, LabelAdmin, _Roles(ArtistMember, ArtistManager)_ |
+| POST | /artists/{id}/accounts | Add artist account | SysAdmin, LabelAdmin, _Roles(ArtistMember, ArtistManager)_ |
+| PUT | /artists/{id}/accounts/{id} | Update artist account | SysAdmin, LabelAdmin, _Roles(ArtistMember, ArtistManager)_ |
+| DELETE | /artists/{id}/accounts/{id} | Delete artist account | SysAdmin, LabelAdmin, _Roles(ArtistMember, ArtistManager)_ |
+| GET | /artists/{id}/links | List artist links | _Anybody_ |
+| POST | /artists/{id}/links | Add artist link | SysAdmin, LabelAdmin, _Roles(ArtistMember, ArtistManager)_ |
+| PUT | /artists/{id}/links/{id} | Update artist link | SysAdmin, LabelAdmin, _Roles(ArtistMember, ArtistManager)_ |
+| DELETE | /artists/{id}/links/{id} | Delete artist link | SysAdmin, LabelAdmin, _Roles(ArtistMember, ArtistManager)_ |
+| GET | /artists/{id}/managers | List artist managers | _Anybody_ |
+| POST | /artists/{id}/managers | Add artist manager | SysAdmin, LabelAdmin, _Roles(ArtistMember, ArtistManager)_ |
+| PUT | /artists/{id}/managers/{id} | Update artist manager | SysAdmin, LabelAdmin, _Roles(ArtistMember, ArtistManager)_ |
+| GET | /artists/{id}/members | List artist members | _Anybody_ |
+| POST | /artists/{id}/members | Add artist member | SysAdmin, LabelAdmin, _Roles(ArtistMember, ArtistManager)_ |
+| PUT | /artists/{id}/members/{id} | Update artist member |  SysAdmin, LabelAdmin, _Roles(ArtistMember, ArtistManager)_ |
