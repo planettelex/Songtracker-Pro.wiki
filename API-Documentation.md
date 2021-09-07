@@ -61,17 +61,17 @@ The API provides the following operations. All operations except the root path r
 | GET | /artists/{id} | Get artist | _Anybody_ | |
 | PUT | /artists/{id} | Update artist | SysAdmin, LabelAdmin, _Roles(ArtistMember, ArtistManager)_ | [Artist](#artist-1) |
 | GET | /artists/{id}/accounts | List artist accounts | SysAdmin, LabelAdmin, _Roles(ArtistMember, ArtistManager)_ | |
-| POST | /artists/{id}/accounts | Add artist account | SysAdmin, LabelAdmin, _Roles(ArtistMember, ArtistManager)_ | [ArtistManager](#artistmanager) |
-| PUT | /artists/{id}/accounts/{id} | Update artist account | SysAdmin, LabelAdmin, _Roles(ArtistMember, ArtistManager)_ | [ArtistManager](#artistmanager) |
+| POST | /artists/{id}/accounts | Add artist account | SysAdmin, LabelAdmin, _Roles(ArtistMember, ArtistManager)_ | [ArtistAccount](#artistaccount) |
+| PUT | /artists/{id}/accounts/{id} | Update artist account | SysAdmin, LabelAdmin, _Roles(ArtistMember, ArtistManager)_ | [ArtistAccount](#artistaccount) |
 | DELETE | /artists/{id}/accounts/{id} | Delete artist account | SysAdmin, LabelAdmin, _Roles(ArtistMember, ArtistManager)_ |
 | GET | /artists/{id}/links | List artist links | _Anybody_ |
 | POST | /artists/{id}/links | Add artist link | SysAdmin, LabelAdmin, _Roles(ArtistMember, ArtistManager)_ |
 | PUT | /artists/{id}/links/{id} | Update artist link | SysAdmin, LabelAdmin, _Roles(ArtistMember, ArtistManager)_ |
-| DELETE | /artists/{id}/links/{id} | Delete artist link | SysAdmin, LabelAdmin, _Roles(ArtistMember, ArtistManager)_ |
-| GET | /artists/{id}/managers | List artist managers | _Anybody_ |
-| POST | /artists/{id}/managers | Add artist manager | SysAdmin, LabelAdmin, _Roles(ArtistMember, ArtistManager)_ |
-| PUT | /artists/{id}/managers/{id} | Update artist manager | SysAdmin, LabelAdmin, _Roles(ArtistMember, ArtistManager)_ |
-| GET | /artists/{id}/members | List artist members | _Anybody_ |
+| DELETE | /artists/{id}/links/{id} | Delete artist link | SysAdmin, LabelAdmin, _Roles(ArtistMember, ArtistManager)_ | |
+| GET | /artists/{id}/managers | List artist managers | _Anybody_ | |
+| POST | /artists/{id}/managers | Add artist manager | SysAdmin, LabelAdmin, _Roles(ArtistMember, ArtistManager)_ | [ArtistManager](#artistmanager) |
+| PUT | /artists/{id}/managers/{id} | Update artist manager | SysAdmin, LabelAdmin, _Roles(ArtistMember, ArtistManager)_ | [ArtistManager](#artistmanager) |
+| GET | /artists/{id}/members | List artist members | _Anybody_ | |
 | POST | /artists/{id}/members | Add artist member | SysAdmin, LabelAdmin, _Roles(ArtistMember, ArtistManager)_ |
 | PUT | /artists/{id}/members/{id} | Update artist member |  SysAdmin, LabelAdmin, _Roles(ArtistMember, ArtistManager)_ |
 
@@ -101,6 +101,17 @@ The API provides the following operations. All operations except the root path r
     "name": "Record Label",
     "email": "test@recordlabel.com"
   }
+}
+```
+### ArtistAccount
+```json
+{
+  "platform": {
+    "id": 11,
+     "name": "PayPal"
+  },
+  "username": "@username",
+  "isPreferred": true
 }
 ```
 ### ArtistManager
