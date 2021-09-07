@@ -1,14 +1,14 @@
-The API provides the following operations. All operations except the root path require a client ID to execute. In addition to that, each endpoint has security to only allow execution by certain users, as described in the 'allowed' column implemented by including the authorization token in the request header.
+The API provides the following operations. All operations except the root path require a client key in the request header to execute. In addition to that, each endpoint has security to only allow execution by authorized users. This is implemented by including an authorization token in the request header.
 
-### Header Keys
+### Headers
 | Key | Value | Purpose |
-| --- | ----- | ------- |
+| :--- | :----- | :------- |
 | ClientKey | Guid | Verifies the request is from a known client. |
 | AuthenticationToken | OAuth Token | Verifies the user making the request is authenticated and authorized. |
 
 ## System Operations
 | Verb | Path | Operation | Allowed |
-| ---- | ---- | --------- | ------- |
+| :---- | :---- | :--------- | :------- |
 | GET | / | Get API info | _Anybody_ |
 | POST | /login | Login user | _Anybody_ |
 | POST | /logout | Logout user | _Anybody_ |
@@ -23,7 +23,7 @@ The API provides the following operations. All operations except the root path r
 | PUT | /platforms/{id} | Update platform | SysAdmin |
 ## User Operations
 | Verb | Path | Operation | Allowed |
-| ---- | ---- | --------- | ------- |
+| :---- | :---- | :--------- | :------- |
 | GET | /invitations | List invitations | SysAdmin, PubAdmin, LabelAdmin |
 | POST | /invitations | Send invitation | SysAdmin, PubAdmin, LabelAdmin |
 | GET | /invitations/{uuid} | Get invitation | _Anybody_ |
@@ -40,21 +40,21 @@ The API provides the following operations. All operations except the root path r
 | DELETE | /users/{id}/accounts/{id} | Delete user account | SysAdmin, PubAdmin, LabelAdmin, _Self_ |
 ## Publisher Operations
 | Verb | Path | Operation | Allowed |
-| ---- | ---- | --------- | ------- |
+| :---- | :---- | :--------- | :------- |
 | GET | /publishers | List publishers | SysAdmin |
 | POST | /publishers | Add publishers | SysAdmin |
 | GET | /publishers/{id} | Get publisher | _Anybody_ |
 | PUT | /publishers/{id} | Update publisher | SysAdmin, PubAdmin |
 ## Record Label Operations
 | Verb | Path | Operation | Allowed |
-| ---- | ---- | --------- | ------- |
+| :---- | :---- | :--------- | :------- |
 | GET | /record-labels | List record labels | SysAdmin |
 | POST | /record-labels | Add record label | SysAdmin |
 | GET | /record-labels/{id} | Get record label | _Anybody_ |
 | PUT | /record-labels/{id} | Update record label | SysAdmin, LabelAdmin |
 ## Artist Operations
 | Verb | Path | Operation | Allowed |
-| ---- | ---- | --------- | ------- |
+| :---- | :---- | :--------- | :------- |
 | GET | /artists | List artists | _Anybody_ |
 | POST | /artists | Add artist | SysAdmin, LabelAdmin |
 | GET | /artists/{id} | Get artist | _Anybody_ |
