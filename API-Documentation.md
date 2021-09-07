@@ -8,20 +8,19 @@ The API provides the following operations. All operations except the root path r
 
 ## Operations
 ### System
-| Verb | Path | Operation | Allowed |
-| :---- | :---- | :--------- | :------- |
-| GET | / | Get API info | _Anybody_ |
-| POST | /login | Login user | _Anybody_ |
-| POST | /logout | Logout user | _Anybody_ |
-| GET | /system | Get system info | SysAdmin |
-| POST | /system/seed | Seed system data | SysAdmin |
-| GET | /countries | List countries | _Anybody_ |
-| GET | /performing-rights-organizations | List performing rights organizations | _Anybody_ |
-| GET | /services | List services | _Anybody_ |
-| GET | /platforms | List platforms | _Anybody_ |
-| POST | /platforms | Add platform | SysAdmin |
-| GET | /platforms/{id} | Get platform | _Anybody_ |
-| PUT | /platforms/{id} | Update platform | SysAdmin |
+| Verb | Path | Operation | Allowed | Body |
+| GET | / | Get API info | _Anybody_ | |
+| POST | /login | Login user | _Anybody_ | [Login](#login)
+| POST | /logout | Logout user | _Anybody_ | |
+| GET | /system | Get system info | SysAdmin | |
+| POST | /system/seed | Seed system data | SysAdmin | |
+| GET | /countries | List countries | _Anybody_ | |
+| GET | /performing-rights-organizations | List performing rights organizations | _Anybody_ | |
+| GET | /services | List services | _Anybody_ | |
+| GET | /platforms | List platforms | _Anybody_ | |
+| POST | /platforms | Add platform | SysAdmin | |
+| GET | /platforms/{id} | Get platform | _Anybody_ | |
+| PUT | /platforms/{id} | Update platform | SysAdmin | |
 ### User
 | Verb | Path | Operation | Allowed |
 | :---- | :---- | :--------- | :------- |
