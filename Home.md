@@ -1,13 +1,15 @@
-Software technical specifications:
+# Songtracker Pro
+Music Income Tracking Software for Record Labels, Publishers, and Artists.
 
-## Database
+## Technical Specifications
+### Database
 * [SQL Server Express](https://docs.microsoft.com/en-us/sql/sql-server/?view=sql-server-ver15)
 
-## Server Dependencies
+### Server Dependencies
 * [.Net Core 3.1](https://dotnet.microsoft.com/download/dotnet/3.1)
 * [.Net Entity Framework](https://docs.microsoft.com/en-us/ef/)
 
-## Web Infrastructure
+### Web Infrastructure
 * [Admin Pro Template](https://wrappixel.com/demos/vuejs-admin-templates/adminpro-vuetify-admin/main/dashboards/modern/)
 * [Admin Pro Documentation](https://www.wrappixel.com/demos/vuejs-admin-templates/adminpro-vuetify-admin/docs/documentation.html)
 * [Google OAuth 2.0](https://developers.google.com/identity/protocols/oauth2/)
