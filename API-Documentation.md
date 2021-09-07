@@ -1,4 +1,5 @@
-# API Documentation
+The API provides the following operations. All operations except the root path require a client ID to execute. In addition to that, each endpoint has security to only allow execution by certain users, as described in the 'allowed' column.
+
 ## System Operations
 | Verb | Path | Operation | Allowed |
 | ---- | ---- | --------- | ------- |
