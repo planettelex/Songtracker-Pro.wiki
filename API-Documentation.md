@@ -23,14 +23,14 @@ The API provides the following operations. All operations except the root path r
 | GET | /platforms/{id} | Get platform | _Anybody_ | |
 | PUT | /platforms/{id} | Update platform | SysAdmin | [Platform](#platform) |
 ### User
-| Verb | Path | Operation | Allowed |
-| :---- | :---- | :--------- | :------- |
-| GET | /invitations | List invitations | SysAdmin, PubAdmin, LabelAdmin |
-| POST | /invitations | Send invitation | SysAdmin, PubAdmin, LabelAdmin |
-| GET | /invitations/{uuid} | Get invitation | _Anybody_ |
-| POST | /invitations/{uuid} | Accept invitation | _Anybody_ |
-| PUT | /invitations/{uuid} | Resend invitation | SysAdmin, PubAdmin, LabelAdmin |
-| DELETE | /invitations/{uuid} | Delete invitation | SysAdmin, PubAdmin, LabelAdmin |
+| Verb | Path | Operation | Allowed | Body |
+| :---- | :---- | :--------- | :------- | :------- |
+| GET | /invitations | List invitations | SysAdmin, PubAdmin, LabelAdmin | |
+| POST | /invitations | Send invitation | SysAdmin, PubAdmin, LabelAdmin | [Invitation](#invitation) |
+| GET | /invitations/{uuid} | Get invitation | _Anybody_ | |
+| POST | /invitations/{uuid} | Accept invitation | _Anybody_ | |
+| PUT | /invitations/{uuid} | Resend invitation | SysAdmin, PubAdmin, LabelAdmin | [Invitation](#invitation) |
+| DELETE | /invitations/{uuid} | Delete invitation | SysAdmin, PubAdmin, LabelAdmin | |
 | GET | /users | List users | SysAdmin, PubAdmin, LabelAdmin |
 | POST | /users | Add user | SysAdmin |
 | GET | /users/{id} | Get user | SysAdmin, PubAdmin, LabelAdmin, _Self_ |
@@ -76,6 +76,65 @@ The API provides the following operations. All operations except the root path r
 | PUT | /artists/{id}/members/{id} | Update artist member |  SysAdmin, LabelAdmin, _Roles(ArtistMember, ArtistManager)_ |
 
 ## JSON
+### Invitation
+```json
+{
+    "invitedByUserId": 1,
+    "name": "Invite Name",
+    "email": "email@mydomain.net",
+    "type": 4,
+    "roles": 3,
+    "publisher": {
+        "id": 1,
+        "name": "Music Publisher",
+        "email": "test@publisher.com"
+    },
+    "recordLabel": {
+        "id": 1,
+        "name": "Record Label",
+        "email": "test@recordlabel.com"
+    },
+    "artist": {
+        "id": 1,
+        "name": "New Artist",
+        "hasServiceMark": false,
+        "recordLabel": {
+            "id": 1,
+            "name": "Record Label",
+            "email": "test@recordlabel.com"
+        }
+    },
+    "createdUser": {
+        "authenticationId": "email@mydomain.net",
+        "person": {
+            "firstName": "First",
+            "middleName": "Middle",
+            "lastName": "Last",
+            "nameSuffix": null,
+            "phone": "(303) 333-3333",
+            "address": {
+                "street": "555 S. Broadway #55",
+                "city": "Denver,
+                "region": "CO",
+                "postalCode": "80998",
+                "country": 
+                {
+                    "id": 1,
+                    "name": "United States",
+                    "isoCode": "USA"
+                }
+            }
+        },
+        "socialSecurityNumber": "999-00-8888",
+        "performingRightsOrganization": {
+            "id": 2,
+            "name": "ASCAP"
+        },
+        "performingRightsOrganizationMemberNumber": "1111111",
+        "soundExchangeAccountNumber": "2222222"
+    }
+}
+```
 ### Login
 ```json
 {
