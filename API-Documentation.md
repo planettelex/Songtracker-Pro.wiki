@@ -9,8 +9,9 @@ The API provides the following operations. All operations except the root path r
 ## Operations
 ### System
 | Verb | Path | Operation | Allowed | Body |
+| :---- | :---- | :--------- | :------- | :---- |
 | GET | / | Get API info | _Anybody_ | |
-| POST | /login | Login user | _Anybody_ | [Login](#login)
+| POST | /login | Login user | _Anybody_ | [Login](#login) |
 | POST | /logout | Logout user | _Anybody_ | |
 | GET | /system | Get system info | SysAdmin | |
 | POST | /system/seed | Seed system data | SysAdmin | |
