@@ -31,14 +31,14 @@ The API provides the following operations. All operations except the root path r
 | POST | /invitations/{uuid} | Accept invitation | _Anybody_ | |
 | PUT | /invitations/{uuid} | Resend invitation | SysAdmin, PubAdmin, LabelAdmin | [Invitation](#invitation) |
 | DELETE | /invitations/{uuid} | Delete invitation | SysAdmin, PubAdmin, LabelAdmin | |
-| GET | /users | List users | SysAdmin, PubAdmin, LabelAdmin |
-| POST | /users | Add user | SysAdmin |
-| GET | /users/{id} | Get user | SysAdmin, PubAdmin, LabelAdmin, _Self_ |
-| PUT | /users/{id} | Update user | SysAdmin, PubAdmin, LabelAdmin, _Self_ |
-| GET | /users/{id}/accounts | List user accounts | SysAdmin, PubAdmin, LabelAdmin, _Self_ |
-| POST | /users/{id}/accounts | Add user account | SysAdmin, PubAdmin, LabelAdmin, _Self_ |
-| PUT | /users/{id}/accounts/{id} | Update user account | SysAdmin, PubAdmin, LabelAdmin, _Self_ |
-| DELETE | /users/{id}/accounts/{id} | Delete user account | SysAdmin, PubAdmin, LabelAdmin, _Self_ |
+| GET | /users | List users | SysAdmin, PubAdmin, LabelAdmin | |
+| POST | /users | Add user | SysAdmin | [User](#user) |
+| GET | /users/{id} | Get user | SysAdmin, PubAdmin, LabelAdmin, _Self_ | |
+| PUT | /users/{id} | Update user | SysAdmin, PubAdmin, LabelAdmin, _Self_ | [User](#user) |
+| GET | /users/{id}/accounts | List user accounts | SysAdmin, PubAdmin, LabelAdmin, _Self_ | |
+| POST | /users/{id}/accounts | Add user account | SysAdmin, PubAdmin, LabelAdmin, _Self_ | [UserAccount](#useraccount) |
+| PUT | /users/{id}/accounts/{id} | Update user account | SysAdmin, PubAdmin, LabelAdmin, _Self_ | [UserAccount](#useraccount) |
+| DELETE | /users/{id}/accounts/{id} | Delete user account | SysAdmin, PubAdmin, LabelAdmin, _Self_ | |
 ### Publisher
 | Verb | Path | Operation | Allowed |
 | :---- | :---- | :--------- | :------- |
@@ -197,5 +197,16 @@ The API provides the following operations. All operations except the root path r
      "name": "Record Label",
      "email": "test@recordlabel.com"
    },
+}
+```
+### UserAccount
+```json
+{
+  "platform": {
+    "id": 11,
+     "name": "PayPal"
+  },
+  "username": "@username",
+  "isPreferred": true
 }
 ```
