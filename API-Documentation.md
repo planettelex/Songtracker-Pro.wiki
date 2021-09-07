@@ -42,10 +42,10 @@ The API provides the following operations. All operations except the root path r
 ### Publisher
 | Verb | Path | Operation | Allowed | Body |
 | :---- | :---- | :--------- | :------- | :------- |
-| GET | /publishers | List publishers | SysAdmin | [Publisher](#publisher-1) |
+| GET | /publishers | List publishers | SysAdmin | |
 | POST | /publishers | Add publishers | SysAdmin | [Publisher](#publisher-1) |
 | GET | /publishers/{id} | Get publisher | _Anybody_ | |
-| PUT | /publishers/{id} | Update publisher | SysAdmin, PubAdmin |
+| PUT | /publishers/{id} | Update publisher | SysAdmin, PubAdmin | [Publisher](#publisher-1) |
 ### Record Label
 | Verb | Path | Operation | Allowed |
 | :---- | :---- | :--------- | :------- |
