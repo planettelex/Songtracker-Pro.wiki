@@ -19,9 +19,9 @@ The API provides the following operations. All operations except the root path r
 | GET | /performing-rights-organizations | List performing rights organizations | _Anybody_ | |
 | GET | /services | List services | _Anybody_ | |
 | GET | /platforms | List platforms | _Anybody_ | |
-| POST | /platforms | Add platform | SysAdmin | |
+| POST | /platforms | Add platform | SysAdmin | [Platform](#platform) |
 | GET | /platforms/{id} | Get platform | _Anybody_ | |
-| PUT | /platforms/{id} | Update platform | SysAdmin | |
+| PUT | /platforms/{id} | Update platform | SysAdmin | [Platform](#platform) |
 ### User
 | Verb | Path | Operation | Allowed |
 | :---- | :---- | :--------- | :------- |
@@ -82,5 +82,19 @@ The API provides the following operations. All operations except the root path r
   "authenticationId": "email@mydomain.net",
   "authenticationToken": "OAUTHTOKEN",
   "tokenExpiration": "2021-09-06T00:01:00.000Z"
+}
+```
+### Platform
+```json
+{
+  "name": "New Music Platform",
+  "website": "https://new.music.com",
+  "services": [{
+    "id": 7,
+    "name": "Digital Sales"
+  },{
+    "id": 3,
+    "name": "Live Streaming"
+  }]
 }
 ```
