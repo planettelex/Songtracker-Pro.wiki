@@ -6,7 +6,8 @@ The API provides the following operations. All operations except the root path r
 | ClientKey | Guid | Verifies the request is from a known client. |
 | AuthenticationToken | OAuth Token | Verifies the user making the request is authenticated and authorized. |
 
-## System Operations
+## Operations
+### System
 | Verb | Path | Operation | Allowed |
 | :---- | :---- | :--------- | :------- |
 | GET | / | Get API info | _Anybody_ |
@@ -21,7 +22,7 @@ The API provides the following operations. All operations except the root path r
 | POST | /platforms | Add platform | SysAdmin |
 | GET | /platforms/{id} | Get platform | _Anybody_ |
 | PUT | /platforms/{id} | Update platform | SysAdmin |
-## User Operations
+### User
 | Verb | Path | Operation | Allowed |
 | :---- | :---- | :--------- | :------- |
 | GET | /invitations | List invitations | SysAdmin, PubAdmin, LabelAdmin |
@@ -38,21 +39,21 @@ The API provides the following operations. All operations except the root path r
 | POST | /users/{id}/accounts | Add user account | SysAdmin, PubAdmin, LabelAdmin, _Self_ |
 | PUT | /users/{id}/accounts/{id} | Update user account | SysAdmin, PubAdmin, LabelAdmin, _Self_ |
 | DELETE | /users/{id}/accounts/{id} | Delete user account | SysAdmin, PubAdmin, LabelAdmin, _Self_ |
-## Publisher Operations
+### Publisher
 | Verb | Path | Operation | Allowed |
 | :---- | :---- | :--------- | :------- |
 | GET | /publishers | List publishers | SysAdmin |
 | POST | /publishers | Add publishers | SysAdmin |
 | GET | /publishers/{id} | Get publisher | _Anybody_ |
 | PUT | /publishers/{id} | Update publisher | SysAdmin, PubAdmin |
-## Record Label Operations
+### Record Label
 | Verb | Path | Operation | Allowed |
 | :---- | :---- | :--------- | :------- |
 | GET | /record-labels | List record labels | SysAdmin |
 | POST | /record-labels | Add record label | SysAdmin |
 | GET | /record-labels/{id} | Get record label | _Anybody_ |
 | PUT | /record-labels/{id} | Update record label | SysAdmin, LabelAdmin |
-## Artist Operations
+### Artist
 | Verb | Path | Operation | Allowed |
 | :---- | :---- | :--------- | :------- |
 | GET | /artists | List artists | _Anybody_ |
