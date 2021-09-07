@@ -5,7 +5,7 @@ Music Income Tracking Software for Record Labels, Publishers, and Artists.
 ### Database
 * [SQL Server Express](https://docs.microsoft.com/en-us/sql/sql-server/?view=sql-server-ver15)
 
-### Server Dependencies
+### Server Infrastructure
 * [.Net Core 3.1](https://dotnet.microsoft.com/download/dotnet/3.1)
 * [.Net Entity Framework](https://docs.microsoft.com/en-us/ef/)
 
