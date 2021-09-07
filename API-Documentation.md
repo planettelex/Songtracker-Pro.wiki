@@ -117,8 +117,7 @@ The API provides the following operations. All operations except the root path r
                 "city": "Denver",
                 "region": "CO",
                 "postalCode": "80998",
-                "country": 
-                {
+                "country": {
                     "id": 1,
                     "name": "United States",
                     "isoCode": "USA"
