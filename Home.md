@@ -1,4 +1,4 @@
-Songtracker Pro is Music Income Tracking Software for Record Labels, Publishers, and Artists.
+**Songtracker Pro** is Music Income Tracking Software for Record Labels, Publishers, and Artists.
 
 ## Technical Specifications
 ### Database
@@ -7,6 +7,7 @@ Songtracker Pro is Music Income Tracking Software for Record Labels, Publishers,
 ### Server Infrastructure
 * [.Net Core 3.1](https://dotnet.microsoft.com/download/dotnet/3.1)
 * [.Net Entity Framework](https://docs.microsoft.com/en-us/ef/)
+* [REST API](https://github.com/planettelex/Songtracker-Pro/wiki/API-Documentation)
 
 ### Web Infrastructure
 * [Admin Pro Template](https://wrappixel.com/demos/vuejs-admin-templates/adminpro-vuetify-admin/main/dashboards/modern/)
