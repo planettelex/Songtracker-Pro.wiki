@@ -114,7 +114,7 @@ The API provides the following operations. All operations except the root path r
             "phone": "(303) 333-3333",
             "address": {
                 "street": "555 S. Broadway #55",
-                "city": "Denver,
+                "city": "Denver",
                 "region": "CO",
                 "postalCode": "80998",
                 "country": 
