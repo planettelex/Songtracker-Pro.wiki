@@ -156,3 +156,46 @@ The API provides the following operations. All operations except the root path r
   }]
 }
 ```
+### User
+```json
+{
+  "authenticationId": "email@mydomain.net",
+  "type": 4,
+  "roles": 3,
+  "person": {
+    "firstName": "First",
+    "middleName": "Middle",
+    "lastName": "Last",
+    "nameSuffix": null,
+    "phone": "(303) 333-3333",
+    "address": {
+      "street": "555 S. Broadway #55",
+      "city": "Denver",
+      "region": "CO",
+      "postalCode": "80998",
+      "country": {
+        "id": 1,
+        "name": "United States",
+        "isoCode": "USA"
+      }
+    }
+  },
+  "socialSecurityNumber": "999-00-8888",
+  "performingRightsOrganization": {
+    "id": 2,
+    "name": "ASCAP"
+  },
+  "performingRightsOrganizationMemberNumber": "1111111",
+  "soundExchangeAccountNumber": "2222222",
+  "publisher": {
+    "id": 1,
+    "name": "Music Publisher",
+    "email": "test@publisher.com"
+   },
+   "recordLabel": {
+     "id": 1,
+     "name": "Record Label",
+     "email": "test@recordlabel.com"
+   },
+}
+```
