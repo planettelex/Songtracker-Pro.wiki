@@ -1,4 +1,4 @@
-Music Income Tracking Software for Record Labels, Publishers, and Artists.
+Songtracker Pro is Music Income Tracking Software for Record Labels, Publishers, and Artists.
 
 ## Technical Specifications
 ### Database
