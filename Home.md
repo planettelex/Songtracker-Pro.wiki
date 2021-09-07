@@ -1,15 +1,19 @@
 **Songtracker Pro** is Music Income Tracking Software for Record Labels, Publishers, and Artists.
 
+[View Interactive Prototype](https://planettelex.github.io/Songtracker-Pro/prototypes/v_0.05/#g=1&p=login)
+
 ## Technical Specifications
 ### Database
 * [SQL Server Express](https://docs.microsoft.com/en-us/sql/sql-server/?view=sql-server-ver15)
 
 ### Server Infrastructure
+Packages managed with [NuGet](https://www.nuget.org/).
 * [.Net Core 3.1](https://dotnet.microsoft.com/download/dotnet/3.1)
 * [.Net Entity Framework](https://docs.microsoft.com/en-us/ef/)
 * [REST API](https://github.com/planettelex/Songtracker-Pro/wiki/API-Documentation)
 
 ### Web Infrastructure
+Packages managed with [npm](https://www.npmjs.com/).
 * [Admin Pro Template](https://wrappixel.com/demos/vuejs-admin-templates/adminpro-vuetify-admin/main/dashboards/modern/)
 * [Admin Pro Documentation](https://www.wrappixel.com/demos/vuejs-admin-templates/adminpro-vuetify-admin/docs/documentation.html)
 * [Google OAuth 2.0](https://developers.google.com/identity/protocols/oauth2/)
