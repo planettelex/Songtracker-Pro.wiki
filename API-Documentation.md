@@ -1,4 +1,10 @@
-The API provides the following operations. All operations except the root path require a client ID to execute. In addition to that, each endpoint has security to only allow execution by certain users, as described in the 'allowed' column.
+The API provides the following operations. All operations except the root path require a client ID to execute. In addition to that, each endpoint has security to only allow execution by certain users, as described in the 'allowed' column implemented by including the authorization token in the request header.
+
+### Header Keys
+| Key | Value | Purpose |
+| --- | ----- | ------- |
+| ClientKey | Guid | Verifies the request is from a known client. |
+| AuthenticationToken | OAuth Token | Verifies the user making the request is authenticated and authorized. |
 
 ## System Operations
 | Verb | Path | Operation | Allowed |
