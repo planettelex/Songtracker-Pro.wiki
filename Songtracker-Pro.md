@@ -1,4 +1,3 @@
-# Songtracker Pro
 Music Income Tracking Software for Record Labels, Publishers, and Artists.
 
 ## Technical Specifications
