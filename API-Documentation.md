@@ -72,8 +72,8 @@ The API provides the following operations. All operations except the root path r
 | POST | /artists/{id}/managers | Add artist manager | SysAdmin, LabelAdmin, _Roles(ArtistMember, ArtistManager)_ | [ArtistManager](#artistmanager) |
 | PUT | /artists/{id}/managers/{id} | Update artist manager | SysAdmin, LabelAdmin, _Roles(ArtistMember, ArtistManager)_ | [ArtistManager](#artistmanager) |
 | GET | /artists/{id}/members | List artist members | _Anybody_ | |
-| POST | /artists/{id}/members | Add artist member | SysAdmin, LabelAdmin, _Roles(ArtistMember, ArtistManager)_ |
-| PUT | /artists/{id}/members/{id} | Update artist member |  SysAdmin, LabelAdmin, _Roles(ArtistMember, ArtistManager)_ |
+| POST | /artists/{id}/members | Add artist member | SysAdmin, LabelAdmin, _Roles(ArtistMember, ArtistManager)_ | [ArtistMember](#artistmember) |
+| PUT | /artists/{id}/members/{id} | Update artist member |  SysAdmin, LabelAdmin, _Roles(ArtistMember, ArtistManager)_ | [ArtistMember](#artistmember) |
 
 ## JSON
 ### Artist
@@ -132,6 +132,22 @@ The API provides the following operations. All operations except the root path r
     "name": "Artist Name"
   },
   "manager": {
+    "id": 2,
+    "firstName": "First",
+    "lastName": "Last"
+  },
+  "startedOn": "2019-08-28",
+  "endedOn": null
+}
+```
+### ArtistMember
+```json
+{
+  "artist": {
+    "id": 1,
+    "name": "Artist Name"
+  },
+  "member": {
     "id": 2,
     "firstName": "First",
     "lastName": "Last"
