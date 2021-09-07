@@ -47,12 +47,12 @@ The API provides the following operations. All operations except the root path r
 | GET | /publishers/{id} | Get publisher | _Anybody_ | |
 | PUT | /publishers/{id} | Update publisher | SysAdmin, PubAdmin | [Publisher](#publisher-1) |
 ### Record Label
-| Verb | Path | Operation | Allowed |
-| :---- | :---- | :--------- | :------- |
-| GET | /record-labels | List record labels | SysAdmin |
-| POST | /record-labels | Add record label | SysAdmin |
-| GET | /record-labels/{id} | Get record label | _Anybody_ |
-| PUT | /record-labels/{id} | Update record label | SysAdmin, LabelAdmin |
+| Verb | Path | Operation | Allowed | Body |
+| :---- | :---- | :--------- | :------- | :------- |
+| GET | /record-labels | List record labels | SysAdmin | |
+| POST | /record-labels | Add record label | SysAdmin | [RecordLabel](#recordlabel) |
+| GET | /record-labels/{id} | Get record label | _Anybody_ | |
+| PUT | /record-labels/{id} | Update record label | SysAdmin, LabelAdmin | [RecordLabel](#recordlabel) |
 ### Artist
 | Verb | Path | Operation | Allowed |
 | :---- | :---- | :--------- | :------- |
@@ -179,6 +179,26 @@ The API provides the following operations. All operations except the root path r
      "name": "ASCAP"
    },
    "performingRightsOrganizationPublisherNumber": "9999999"
+}
+```
+### RecordLabel
+```json
+{
+  "name": "Record Label",
+  "taxId": "77-123456",
+  "email": "test@recordlabel.com",
+  "phone": "(333) 333-3333",
+  "address": {
+    "street": "999 Tahoma 
+    "city": "Sacramento",
+    "region": "CA",
+    "postalCode": "90243",
+    "country": {
+      "id": 1,
+      "name": "United States",
+      "isoCode": "USA"
+    }
+  }
 }
 ```
 ### User
