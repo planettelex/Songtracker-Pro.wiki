@@ -25,3 +25,6 @@ Packages managed with [NuGet](https://www.nuget.org/).
 
 ### Database
 * [SQL Server Express](https://docs.microsoft.com/en-us/sql/sql-server/?view=sql-server-ver15)
+
+### Storage
+* [Azure Blob Storage](https://azure.microsoft.com/en-us/services/storage/blobs/#overview)
