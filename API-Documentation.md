@@ -1,5 +1,7 @@
 The API provides the following operations. All operations except the root path require a client key in the request header to execute. In addition to that, each endpoint has security to only allow execution by authorized users. This is implemented by including an authorization token in the request header.
 
+Even if an endpoint is allowed to a user, some sensitive data (like tax ids) may be redacted (set to null) before returning the request based on the user type and roles.
+
 ## Headers
 | Key | Value | Purpose |
 | :--- | :----- | :------- |
